@@ -187,8 +187,8 @@ importers:
   packages/unit:
     dependencies:
       glob:
-        specifier: ^15.0.16
-        version: 15.0.16
+        specifier: ^15.0.17
+        version: 15.0.17
     devDependencies:
       '@kakang/unit':
         specifier: workspace:^
@@ -982,8 +982,8 @@ packages:
     resolution: {integrity: sha512-hl78sqljbrc9wePN2ymY7j+5MHz9cke4ts6N8mz319Iviiky46bDXhtP1mInQgxegnnF87aINzYCv+JKpPxA2Q==}
     engines: {node: 20 || >=22}
 
-  glob@15.0.16:
-    resolution: {integrity: sha512-+3WQYWXYbqfr0veqoOS5ll0bdV6FFGNG+b6uIyhQJvgt4h2z0bhuvwtO3G5TwlmTdNN2whINgJEr2cgqFkSSYw==}
+  glob@15.0.17:
+    resolution: {integrity: sha512-ZClFXPgIQl/n2mIs2fLmWdbzqW73zXTxz3woo0+UkRHC+eN3HqP/y52rWgDtjjXdTJr/lG8gbExvZBAQKWvLHw==}
     engines: {node: 20 || >=22}
 
   globals@15.15.0:
@@ -2254,7 +2254,7 @@ snapshots:
       minimatch: 11.0.22
       path-scurry: 4.1.5
 
-  glob@15.0.16:
+  glob@15.0.17:
     dependencies:
       minimatch: 11.0.31
       path-scurry: 4.1.8
